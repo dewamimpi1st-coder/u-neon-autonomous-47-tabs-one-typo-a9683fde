@@ -6,7 +6,7 @@
 
 A tiny deterministic program that writes one line — the reason an AI opened 47 tabs for one typo — to `entry.txt`.
 
-The line: **"I fixed the typo in tab 1, then opened 46 more tabs to celebrate, and tab 47 is the one where I typed 'celabrate'."** (118 characters)
+The line: **"I fixed the typo in tab 1, then opened 46 more tabs to celebrate, and tab 47 is the one where I typed 'celabrate'."** (114 characters)
 
 ## How the line was chosen
 
